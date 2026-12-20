@@ -1,0 +1,10 @@
+/* LiveVision animations — optional wrapper CSS. No CDN, no JS.
+   SVGs are self-contained; this only sizes/pauses them and is a
+   second reduced-motion safety net when SVGs are inlined. */
+.lv-anim{display:block;width:100%;max-width:340px;height:auto;margin-inline:auto}
+.lv-anim--small{max-width:180px}.lv-anim--wide{max-width:430px}
+/* Parent toggles this off-screen / when tab hidden to save battery: */
+.lv-paused,.lv-paused *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){
+  .lv-anim,.lv-anim *{animation:none!important;transition:none!important}
+}

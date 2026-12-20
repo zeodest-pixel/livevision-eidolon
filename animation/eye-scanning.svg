@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- LiveVision eye scanning. Inline or <img>. transform/opacity only. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-labelledby="t d">
+<title id="t">LiveVision scanning</title><desc id="d">An eye slowly scanning left and right with a gold scan line.</desc>
+<style>
+.iris{animation:look 4.8s ease-in-out infinite;transform-origin:120px 80px}
+.scan{animation:sweep 4.8s ease-in-out infinite;opacity:.55}
+.lid{animation:blink 6s ease-in-out infinite;transform-origin:120px 80px}
+@keyframes look{0%,100%{transform:translateX(-16px)}50%{transform:translateX(16px)}}
+@keyframes sweep{0%,100%{transform:translateX(-62px);opacity:.25}50%{transform:translateX(62px);opacity:.6}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<defs><clipPath id="eyeclip"><path d="M20 80 Q120 8 220 80 Q120 152 20 80Z"/></clipPath></defs>
+<path d="M20 80 Q120 8 220 80 Q120 152 20 80Z" fill="#2e1065" stroke="#f5c542" stroke-width="3"/>
+<g clip-path="url(#eyeclip)">
+ <rect class="scan" x="118" y="18" width="4" height="124" rx="2" fill="#f5c542"/>
+ <g class="iris"><circle cx="120" cy="80" r="34" fill="#7c3aed" stroke="#d8ccff" stroke-width="2"/><circle cx="120" cy="80" r="15" fill="#14092b"/><circle cx="127" cy="72" r="5" fill="#fff"/></g>
+</g>
+<g class="lid"><path d="M20 80 Q120 8 220 80 Q120 152 20 80Z" fill="none" stroke="#f5c542" stroke-width="3"/></g>
+<path d="M8 28v-14h14M218 14h14v14M232 132v14h-14M22 146H8v-14" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round"/>
+</svg>
