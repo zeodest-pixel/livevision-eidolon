@@ -1,0 +1,6 @@
+*.keystore
+*.jks
+keys.json
+CHAVE-PRIVADA*
+inbox/
+logs/

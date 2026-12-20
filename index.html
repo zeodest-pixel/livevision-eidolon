@@ -5,98 +5,124 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#14092b">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Baixar e instalar o LiveVision EIDOLON v2.0 para Android.">
-<title>LiveVision EIDOLON — Baixar e instalar</title>
+<meta name="description" content="Baixar e instalar o LiveVision EIDOLON v3.0 para Android: mostra tua tela pro capitalista em dois toques.">
+<meta property="og:title" content="LiveVision EIDOLON v3.0 — Baixar e instalar">
+<meta property="og:description" content="App Android pra mostrar tua tela pro capitalista. Dois toques pra instalar.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="capa-860.webp">
+<title>LiveVision EIDOLON v3.0 — Baixar e instalar</title>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
 <style>
   /* Fundo escuro já no primeiro paint: sem flash branco */
   html{background:#14092b;color-scheme:dark}
   *{box-sizing:border-box}
   body{
-    margin:0;background:#14092b;color:#ece7ff; /* off-white: menos halação que branco puro */
+    margin:0;background:#14092b;color:#f5f1ff; /* off-white: menos halação que branco puro */
     font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
     font-size:17px;line-height:1.55;
-    min-height:100svh;padding:24px 18px 40px;
+    min-height:100svh;padding:16px 16px 44px;
     -webkit-tap-highlight-color:transparent;
   }
   main{max-width:430px;margin:0 auto}
-  .icon{
-    width:92px;height:92px;margin:8px auto 16px;border-radius:24px;
-    background:linear-gradient(135deg,#7c3aed,#2e1065);
-    border:2px solid #f5c542;display:flex;align-items:center;justify-content:center;
-    font-size:44px;line-height:1;
+  img{display:block;max-width:100%}
+  .capa{
+    width:100%;height:auto;aspect-ratio:860/484;object-fit:cover;
+    border-radius:20px;border:1px solid #3d2473;background:#1d0b3d;
   }
-  h1{font-size:30px;line-height:1.15;margin:0 0 8px;text-align:center}
-  .sub{color:#d8ccff;text-align:center;margin:0 0 18px}
-  .badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 6px;padding:0;list-style:none}
+  .cabeca{display:flex;gap:14px;align-items:center;margin:18px 0 6px}
+  .icone{width:76px;height:76px;border-radius:20px;border:1px solid #f5c542;flex:none}
+  h1{font-size:29px;line-height:1.12;margin:0}
+  h1 .ouro{color:#f5c542}
+  .versao{
+    display:inline-block;margin-top:6px;padding:2px 10px;border-radius:999px;
+    border:1px solid #8b6fe8;background:#22104d;color:#ece7ff;
+    font-size:14px;font-weight:700;
+  }
+  .sub{color:#d3c8f7;margin:10px 0 16px;font-size:18px}
+  .sub strong{color:#f5f1ff}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
   .badges li{
-    border:1px solid #8b6fe8;border-radius:999px;padding:7px 12px;
-    font-size:14px;font-weight:600;color:#ece7ff;background:#22104d;
+    border:1px solid #8b6fe8;border-radius:999px;padding:8px 13px;
+    font-size:14px;font-weight:600;color:#f5f1ff;background:#22104d;
   }
   .badges li b{color:#f5c542}
   a.btn{
     display:flex;align-items:center;justify-content:center;gap:10px;
-    min-height:68px; /* alvo bem acima de 48dp */
-    margin:22px 0 10px;padding:18px;border-radius:18px;
-    background:#f5c542;color:#14092b;
+    min-height:68px; /* alvo bem acima de 48dp, fácil de acertar com o polegar */
+    margin:20px 0 10px;padding:18px 14px;border-radius:18px;
+    background:#f5c542;color:#22103f;
     font-size:22px;font-weight:800;text-align:center;text-decoration:none;
     box-shadow:0 6px 24px rgba(245,197,66,.25);
   }
   a.btn:active{transform:scale(.98)}
-  a.btn:focus-visible,summary:focus-visible,button:focus-visible{
-    outline:3px solid #ece7ff;outline-offset:3px;
+  a.btn:focus-visible,summary:focus-visible{
+    outline:3px solid #f5f1ff;outline-offset:3px;
   }
-  .meta{text-align:center;color:#c9bcf5;font-size:15px;margin:0 0 22px}
+  .meta{text-align:center;color:#d3c8f7;font-size:15px;margin:0 0 8px}
+  .status{text-align:center;color:#7de8b0;font-weight:700;min-height:26px;margin:0 0 14px}
   section{
     background:#1d0b3d;border:1px solid #3d2473;border-radius:16px;
     padding:18px;margin:0 0 16px;
   }
-  h2{font-size:20px;margin:0 0 12px;color:#f5c542}
+  h2{font-size:21px;line-height:1.25;margin:0 0 12px;color:#f5c542}
+  p{margin:8px 0}
+  .suave{color:#d3c8f7}
   ol.steps{margin:0;padding:0;list-style:none;counter-reset:passo}
   ol.steps li{
     counter-increment:passo;position:relative;
-    padding:10px 0 10px 52px;min-height:48px;
+    padding:10px 0 10px 54px;min-height:48px;
   }
   ol.steps li::before{
-    content:counter(passo);position:absolute;left:0;top:6px;
-    width:38px;height:38px;border-radius:50%;
-    background:#f5c542;color:#14092b;font-weight:800;font-size:19px;
+    content:counter(passo);position:absolute;left:0;top:8px;
+    width:40px;height:40px;border-radius:50%;
+    background:#f5c542;color:#22103f;font-weight:800;font-size:20px;
     display:flex;align-items:center;justify-content:center;
   }
   ol.steps li + li{border-top:1px solid #3d2473}
-  p{margin:8px 0}
-  .aviso{color:#d8ccff}
+  ul.check{margin:0;padding:0;list-style:none}
+  ul.check li{padding:8px 0 8px 34px;position:relative}
+  ul.check li::before{
+    content:"✓";position:absolute;left:2px;top:8px;
+    color:#7de8b0;font-weight:800;
+  }
+  ul.check li + li{border-top:1px solid #3d2473}
+  .e-agora{border-color:#f5c542}
+  .e-agora[hidden]{display:none}
   details{border-top:1px solid #3d2473}
   details:first-of-type{border-top:0}
   summary{
     min-height:56px;display:flex;align-items:center;cursor:pointer;
-    font-weight:700;padding:10px 4px;list-style:none;
+    font-weight:700;padding:12px 4px;list-style:none;
   }
   summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";margin-left:auto;font-size:24px;color:#f5c542;padding-left:12px}
+  summary::after{content:"+";margin-left:auto;font-size:26px;line-height:1;color:#f5c542;padding-left:12px;flex:none}
   details[open] summary::after{content:"–"}
-  details p{color:#d8ccff;margin:0 4px 14px}
-  .sha{
-    font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;
-    word-break:break-all;color:#c9bcf5;background:#14092b;
-    border:1px solid #3d2473;border-radius:10px;padding:12px;margin:10px 0;
-  }
-  button.copiar{
-    min-height:52px;width:100%;border-radius:12px;cursor:pointer;
-    background:#2e1065;color:#ece7ff;border:1px solid #8b6fe8;
-    font-size:16px;font-weight:700;font-family:inherit;
-  }
-  button.copiar:active{transform:scale(.99)}
-  footer{color:#b7a8e8;font-size:14px;text-align:center;margin-top:20px}
+  details p{color:#d3c8f7;margin:0 4px 14px}
+  details p strong{color:#f5f1ff}
+  footer{color:#c9bcf5;font-size:14px;text-align:center;margin-top:22px}
   @media (prefers-reduced-motion:reduce){
-    a.btn:active,button.copiar:active{transform:none}
+    a.btn:active{transform:none}
   }
 </style>
-<link rel="icon" href="favicon-32.png"><link rel="stylesheet" href="animation/livevision-animations.css"></head>
-<body><img class="lv-anim" src="animation/eye-scanning.svg" alt="Olho LiveVision escaneando" width="180">
+</head>
+<body>
 <main>
-  <div class="icon" aria-hidden="true">👁️</div>
-  <h1>LiveVision EIDOLON</h1>
-  <p class="sub">App Android pra compartilhar tua tela comigo.<br>Só 2 toques pra instalar.</p>
+  <img class="capa" src="capa-430.webp"
+       srcset="capa-430.webp 430w, capa-860.webp 860w"
+       sizes="(max-width:462px) calc(100vw - 32px), 430px"
+       width="860" height="484" fetchpriority="high"
+       alt="Capa do LiveVision EIDOLON: um olho roxo dentro de cantos dourados de câmera, ao lado de um celular. Texto da capa: Mostra tua tela pro capitalista.">
+
+  <div class="cabeca">
+    <img class="icone" src="icon-192.webp" width="192" height="192"
+         alt="Ícone do LiveVision: olho dourado dentro de uma moldura de câmera, sobre fundo roxo escuro.">
+    <div>
+      <h1>LiveVision <span class="ouro">EIDOLON</span></h1>
+      <span class="versao">Versão 3.0 · Android</span>
+    </div>
+  </div>
+
+  <p class="sub">App pra <strong>mostrar tua tela pro capitalista</strong> quando tu quiser. Instala em <strong>dois toques</strong>: baixar, depois instalar.</p>
 
   <ul class="badges" aria-label="Segurança">
     <li><b>HTTPS</b> sempre</li>
@@ -104,86 +130,91 @@
     <li>Sem conta, sem anúncio</li>
   </ul>
 
-  <a class="btn" href="LiveVision-EIDOLON.apk" download="LiveVision-EIDOLON.apk">⬇️ BAIXAR E INSTALAR</a>
-  <p class="meta">Versão <strong>2.0</strong> · <strong>25 KB</strong> (25.038 bytes) · Android 8 ou mais novo</p>
+  <a class="btn" id="baixar" href="LiveVision-EIDOLON.apk" download="LiveVision-EIDOLON.apk">⬇️ BAIXAR E INSTALAR</a>
+  <p class="meta">Versão <strong>3.0</strong> · 302 KB · Android 8 ou mais novo<br>SHA-256: <code>6a36548234a980350d34099fd8ef97053d56b224ab010b82a024b83d2671fd72</code></p>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
 
-  <section aria-labelledby="como-instalar">
-    <h2 id="como-instalar">Como instalar</h2>
+  <section class="e-agora" id="e-agora" aria-labelledby="e-agora-titulo" hidden>
+    <h2 id="e-agora-titulo">Baixou. E agora?</h2>
     <ol class="steps">
-      <li>Toca no botão amarelo <strong>BAIXAR E INSTALAR</strong> aqui em cima.</li>
-      <li>Toca no arquivo baixado (<strong>LiveVision-EIDOLON.apk</strong>) e depois em <strong>Instalar</strong>.</li>
-      <li>Abre o app, cola a <strong>URL do servidor</strong> e a tua <strong>API key</strong> (os dois que eu te passar) e toca em <strong>Compartilhar tela</strong>.</li>
+      <li>Toca no <strong>arquivo baixado</strong> — na notificação do download ou no app <strong>Arquivos / Downloads</strong>.</li>
+      <li>Se o Android pedir, permite <strong>“instalar desta fonte”</strong> pro teu navegador e volta pra tela de instalação.</li>
+      <li>Se o Play Protect avisar, toca em <strong>“Mais detalhes”</strong> e depois em <strong>“Instalar mesmo assim”</strong>.</li>
+      <li>Abre o LiveVision, cola a <strong>URL do servidor</strong> e a <strong>API key</strong> do arquivo privado, e toca em <strong>Compartilhar tela</strong>.</li>
     </ol>
-    <p class="aviso">Sem a URL e a chave o app abre, mas não conecta — é de propósito: só quem tem a chave entra. Se ainda não recebeu, pede que eu te entrego em arquivo privado.</p>
   </section>
 
-  <section aria-labelledby="duvidas">
-    <h2 id="duvidas">Dúvidas rápidas</h2>
+  <section aria-labelledby="como-instalar">
+    <h2 id="como-instalar">Como instalar, em 3 passos</h2>
+    <ol class="steps">
+      <li>Toca no botão amarelo <strong>BAIXAR E INSTALAR</strong> aqui em cima. O arquivo se chama <strong>LiveVision-EIDOLON.apk</strong> — APK é o arquivo de instalação de um app Android.</li>
+      <li>Toca no arquivo baixado e depois em <strong>Instalar</strong>. Se aparecer algum aviso do Android, o resgate aqui embaixo explica cada um.</li>
+      <li>Abre o app, cola a <strong>URL do servidor</strong> (o endereço do servidor, começa com https://) e a tua <strong>API key</strong> (a chave secreta, tipo uma senha) — os dois vêm no arquivo privado que eu te entrego — e toca em <strong>Compartilhar tela</strong>.</li>
+    </ol>
+    <p class="suave">Sem a URL e a chave o app abre, mas não conecta. É de propósito: só quem tem a chave entra. Se ainda não recebeu o arquivo privado, me pede no chat — <strong>nunca cole a chave no chat</strong>, nem aqui no site.</p>
+  </section>
+
+  <section aria-labelledby="seguranca">
+    <h2 id="seguranca">Segurança, sem enrolação</h2>
+    <ul class="check">
+      <li><strong>Só HTTPS:</strong> a conexão com o servidor é sempre criptografada. Endereço sem https:// o app recusa.</li>
+      <li><strong>A chave nunca passa pelo chat nem por este site.</strong> Ela vai do arquivo privado direto pro app, e fica guardada criptografada no celular.</li>
+      <li><strong>Tu manda:</strong> a tela só é compartilhada quando tu toca pra compartilhar, e tu pode parar quando quiser.</li>
+      <li><strong>Aviso honesto:</strong> tudo que estiver na tela vai na imagem enviada — inclusive uma notificação que chegar bem na hora. Fecha o que for privado antes de mostrar.</li>
+      <li><strong>Este site não rastreia ninguém:</strong> sem conta, sem anúncio, sem analytics. Abrir a página não manda nada pra terceiro.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="travou">
+    <h2 id="travou">Travou? Resolve aqui</h2>
 
     <details>
       <summary>O Android pediu pra “permitir instalar desta fonte”. E agora?</summary>
-      <p>É normal fora da Play Store. Toca em <strong>Configurações</strong> na janelinha, liga a opção <strong>“Permitir desta fonte”</strong> (ou “Instalar apps desconhecidos”) pro teu navegador, volta e toca em <strong>Instalar</strong>. Depois pode desligar de novo, se quiser.</p>
+      <p>É normal pra app fora da Play Store. Toca em <strong>Configurações</strong> na janelinha, liga a opção <strong>“Permitir desta fonte”</strong> (em alguns celulares chama “Instalar apps desconhecidos”) pro teu navegador, volta e toca em <strong>Instalar</strong>. Depois de instalar, pode desligar a opção de novo, se quiser.</p>
     </details>
 
     <details>
       <summary>Apareceu um aviso do Play Protect. É vírus?</summary>
-      <p>Não: o aviso aparece pra quase todo app fora da Play Store. Toca em <strong>“Mais detalhes”</strong> e depois em <strong>“Instalar mesmo assim”</strong>. Pra conferir que o arquivo é o certo, compara o SHA-256 aqui embaixo.</p>
+      <p>Não é sinal de vírus: esse aviso aparece pra quase todo app instalado fora da Play Store. Toca em <strong>“Mais detalhes”</strong> e depois em <strong>“Instalar mesmo assim”</strong>. Se o botão não aparecer, fecha o aviso, abre o arquivo de novo pelos Downloads e tenta outra vez.</p>
+    </details>
+
+    <details>
+      <summary>Deu “app não instalado”. O que eu faço?</summary>
+      <p>Quase sempre é download incompleto. Apaga o <strong>LiveVision-EIDOLON.apk</strong> dos Downloads, baixa de novo pelo botão amarelo desta página e instala o arquivo novo. Se tiver uma versão antiga instalada, não precisa desinstalar: instala por cima que o Android atualiza e mantém tuas configurações.</p>
     </details>
 
     <details>
       <summary>Baixei, mas não acho o arquivo. Cadê?</summary>
-      <p>Abre o app <strong>Arquivos</strong> (ou <strong>Downloads</strong>) do celular e procura <strong>LiveVision-EIDOLON.apk</strong>. Ou baixa de novo pelo botão amarelo — são só 25 KB.</p>
+      <p>Abre o app <strong>Arquivos</strong> (ou <strong>Downloads</strong>) do celular e procura <strong>LiveVision-EIDOLON.apk</strong>. Também dá pra tocar na notificação de download concluído. Se não achar de jeito nenhum, baixa de novo pelo botão amarelo.</p>
     </details>
 
     <details>
       <summary>Instalei. E a URL do servidor e a API key?</summary>
-      <p>Abre o LiveVision: tem dois campos, <strong>URL do servidor</strong> e <strong>API key</strong>. Cola os dois exatamente como estão no arquivo privado que eu te entregar (nunca cole a chave no chat) (sem espaço no começo nem no fim) e toca em <strong>Compartilhar tela</strong>. A chave fica guardada criptografada no celular e a conexão é só por HTTPS.</p>
+      <p>Abre o LiveVision: tem dois campos, <strong>URL do servidor</strong> e <strong>API key</strong>. Cola os dois exatamente como estão no arquivo privado que eu te entreguei, sem espaço no começo nem no fim, e toca em <strong>Compartilhar tela</strong>. A URL precisa começar com <strong>https://</strong> — sem isso o app não envia nada, por segurança.</p>
     </details>
 
     <details>
-      <summary>Precisa desinstalar a versão antiga?</summary>
-      <p>Não. Instala por cima que o Android atualiza e mantém tuas configurações.</p>
+      <summary>Colei tudo, mas não conecta. Por quê?</summary>
+      <p>Confere três coisas, nessa ordem: <strong>1)</strong> a URL está completa e começa com https://; <strong>2)</strong> a chave foi colada inteira, sem espaço sobrando; <strong>3)</strong> o celular está com internet. Se mesmo assim recusar, a chave pode ter expirado — me chama no chat que eu te entrego uma nova em arquivo privado. Não cole a chave no chat pra “conferir”.</p>
     </details>
   </section>
 
-  <section aria-labelledby="conferir">
-    <h2 id="conferir">Conferir o arquivo (SHA-256)</h2>
-    <p class="aviso">Impressão digital do APK v2.0. Se bater com a do arquivo baixado, é o original, sem alteração:</p>
-    <p class="sha" id="sha">d9fb541cac13063d7d0a93b38be9214888a9d0c47079f62a84a397f55aae56f5</p>
-    <button class="copiar" type="button" id="copiar-sha">Copiar SHA-256</button>
-  </section>
+  <a class="btn" href="LiveVision-EIDOLON.apk" download="LiveVision-EIDOLON.apk">⬇️ BAIXAR A V3.0</a>
+  <p class="meta">LiveVision EIDOLON v3.0 · Android 8 ou mais novo</p>
 
-  <footer>LiveVision EIDOLON v2.0 · feito pra ti, Neru 💜</footer>
+  <footer>Feito pra ti, Neru 💜</footer>
 </main>
 
 <script>
 (function () {
   "use strict";
-  var btn = document.getElementById("copiar-sha");
-  var sha = document.getElementById("sha");
-  if (!btn || !sha) return;
+  var btn = document.getElementById("baixar");
+  var caixa = document.getElementById("e-agora");
+  var status = document.getElementById("status");
+  if (!btn || !caixa || !status) return;
   btn.addEventListener("click", function () {
-    var texto = sha.textContent.trim();
-    function ok() {
-      btn.textContent = "Copiado ✓";
-      setTimeout(function () { btn.textContent = "Copiar SHA-256"; }, 2000);
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(texto).then(ok, function () { fallback(); });
-    } else {
-      fallback();
-    }
-    function fallback() {
-      var ta = document.createElement("textarea");
-      ta.value = texto;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand("copy"); ok(); }
-      catch (e) { btn.textContent = "Segura e copia o código acima"; }
-      document.body.removeChild(ta);
-    }
+    caixa.hidden = false;
+    status.textContent = "Download começando — segue o “E agora?” aqui embaixo.";
   });
 })();
 </script>
